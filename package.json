@@ -1,0 +1,27 @@
+{
+  "name": "career-guidance-quiz12",
+  "version": "1.0.0",
+  "description": "Career Guidance Quiz for Class 12 Students",
+  "main": "index.html",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sevasahayog/career-guidance-quiz12.git"
+  },
+  "keywords": [
+    "career-guidance",
+    "quiz",
+    "education"
+  ],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/sevasahayog/career-guidance-quiz12/issues"
+  },
+  "homepage": "https://github.com/sevasahayog/career-guidance-quiz12#readme",
+  "dependencies": {
+    "@vercel/analytics": "^2.0.1"
+  }
+}
